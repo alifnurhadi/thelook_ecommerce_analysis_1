@@ -25,16 +25,18 @@ query temen temen
 
 melakukan analisa untuk memberikan insight agar thelook bertumbuh
 
+
 # DATASET
 
 bigquery public data -> the look ecommerce
 
-# tools
+
+# TOOLS
 
 - bigquery
 
 
-# analisa
+# ANALISA
 
 **bagaimana penjualan per kategori dari product yang tersedia di thelook ecommerce ?**
 
