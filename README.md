@@ -24,17 +24,17 @@ query temen temen
 # TUJUAN
 
 melakukan analisa untuk memberikan insight agar thelook bertumbuh
-
+---
 
 # DATASET
 
 bigquery public data -> the look ecommerce
-
+---
 
 # TOOLS
 
 - bigquery
-
+---
 
 # ANALISA
 
