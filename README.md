@@ -21,8 +21,20 @@ query temen temen
 
 ```
 
+# TUJUAN
 
-# contoh 1
+melakukan analisa untuk memberikan insight agar thelook bertumbuh
+
+# DATASET
+
+bigquery public data -> the look ecommerce
+
+# tools
+
+- bigquery
+
+
+# analisa
 
 **bagaimana penjualan per kategori dari product yang tersedia di thelook ecommerce ?**
 
