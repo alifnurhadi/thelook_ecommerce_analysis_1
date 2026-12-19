@@ -38,6 +38,9 @@ bigquery public data -> the look ecommerce
 # TOOLS
 
 - bigquery
+
+# Language
+- SQL
 ---
 
 # ANALISA
