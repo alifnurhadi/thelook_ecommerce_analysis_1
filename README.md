@@ -43,6 +43,11 @@ bigquery public data -> the look ecommerce
 - SQL
 ---
 
+
+test<br>
+<img width="1440" height="900" alt="Screenshot 2026-05-21 at 21 54 05" src="https://github.com/user-attachments/assets/f48b1924-ff9c-44f4-ad8f-1558fcb44acf" />
+
+
 # ANALISA
 
 ## 1. **bagaimana penjualan per kategori dari product yang tersedia di thelook ecommerce ?**
