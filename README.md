@@ -61,3 +61,17 @@ ORDER BY total_sales DESC
 **output**
 
 - kategori penjualan terbanyak ada pada Outerwear & Coats , Jeans , Sweaters
+
+
+
+**berapa banyak order yang tercreate pada thelook ecommerce berdasarkan gendernya?**
+```
+select u.gender , o.status , count(*) as total_order
+FROM bigquery-public-data.thelook_ecommerce.orders as o
+INNER JOIN bigquery-public-data.thelook_ecommerce.users as u
+  ON o.user_id = u.id
+GROUP BY u.gender , o.status
+ORDER BY total_order DESC
+```
+**output**
+- baik female dan juga male banyak order masih pada status shipped yang jika ditotal ada di angka 37k-ish , setelah status complete dengan jumlah order hingga di angka 30k-ish
