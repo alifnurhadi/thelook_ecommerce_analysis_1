@@ -42,7 +42,7 @@ bigquery public data -> the look ecommerce
 
 # ANALISA
 
-**bagaimana penjualan per kategori dari product yang tersedia di thelook ecommerce ?**
+## 1. **bagaimana penjualan per kategori dari product yang tersedia di thelook ecommerce ?**
 
 ```
 SELECT
@@ -64,7 +64,7 @@ ORDER BY total_sales DESC
 
 
 
-**berapa banyak order yang tercreate pada thelook ecommerce berdasarkan gendernya?**
+## 2. **berapa banyak order yang tercreate pada thelook ecommerce berdasarkan gendernya?**
 ```
 select u.gender , o.status , count(*) as total_order
 FROM bigquery-public-data.thelook_ecommerce.orders as o
