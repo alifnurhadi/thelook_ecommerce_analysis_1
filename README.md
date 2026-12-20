@@ -45,11 +45,7 @@ bigquery public data -> the look ecommerce
 
 
 test<br>
-<img width="1440" height="900" alt="Screenshot 2026-05-21 at 21 54 05" src="https://github.com/user-attachments/assets/f48b1924-ff9c-44f4-ad8f-1558fcb44acf" />
-
-
-
-<img width="2310" height="1300" alt="image" src="https://github.com/user-attachments/assets/b269307b-6227-4ede-81f2-f8445a3e8b30" />
+<img width="2430" height="1356" alt="image" src="https://github.com/user-attachments/assets/a239e833-5433-4dd2-bc2c-6806c83accd6" />
 
 
 # ANALISA
